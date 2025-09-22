@@ -1,0 +1,16 @@
+path: /data2/linye/project/yolov_BDD100K/BDD100K_640
+train: images/100k/train
+val: images/100k/val
+test: images/100k/test
+
+names:
+  0: bus
+  1: traffic light
+  2: traffic sign
+  3: person
+  4: bike
+  5: truck
+  6: motor
+  7: car
+  8: rider
+  # 9: train
