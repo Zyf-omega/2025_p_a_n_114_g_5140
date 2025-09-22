@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+The picture is saved in ../../../../../6.Pic/outcom.bmp
+$stop called at time : 8200977 ns : File "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/video_to_pic.sv" Line 118
+INFO: xsimkernel Simulation Memory Usage: 52768 KB (Peak: 52768 KB), Simulation CPU Usage: 108608 ms

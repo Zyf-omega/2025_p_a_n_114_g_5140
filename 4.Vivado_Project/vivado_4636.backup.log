@@ -1,0 +1,597 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Sep 13 11:39:30 2025
+# Process ID         : 4636
+# Current directory  : D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent33416 D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\4.Vivado_Project\haze_removal.xpr
+# Log file           : D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/vivado.log
+# Journal file       : D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project\vivado.jou
+# Running On         : zhangyifan
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : Intel(R) Core(TM) Ultra 9 275HX
+# CPU Frequency      : 3072 MHz
+# CPU Physical cores : 24
+# CPU Logical cores  : 24
+# Host memory        : 33752 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 35900 MB
+# Available Virtual  : 11365 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.xpr
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project'
+INFO: [Project 1-313] Project file moved from 'E:/github/fpga_project/Haze-Removal-Using-Dark-Channel-Prior-Based-On-FPGA/4.Vivado_Project' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.gen/sources_1'.
+WARNING: [filemgmt 56-3] IPUserFilesDir: Could not find the directory 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.ip_user_files'.
+Scanning sources...
+Finished scanning sources
+INFO: [Project 1-230] Project 'haze_removal.xpr' upgraded for this version of Vivado.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'haze_removal_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'haze_removal_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj haze_removal_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/VIP_RGB888_YCbCr444.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module VIP_RGB888_YCbCr444
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/calculate_A.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module calculate_A
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dark_channel
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module haze_removal_cal
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module haze_removal_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/matrix_generate_3x3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matrix_generate_3x3
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/one_column_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module one_column_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module search_block_min
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sort3
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/src_min.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module src_min
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/time_alignment.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module time_alignment
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/tx_get.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tx_get
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/ycbcr2rgb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module YCbCr2RGB
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sim_cmos
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/video_to_pic.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module video_to_pic
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/haze_removal_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module haze_removal_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:05 . Memory (MB): peak = 1211.160 ; gain = 0.000
+INFO: [USF-XSim-69] 'compile' step finished in '5' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 24 for port 'pre_img' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v:54]
+WARNING: [VRFC 10-3091] actual bit length 24 differs from formal bit length 8 for port 'pre_img_y' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v:66]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" Line 1. Module sim_cmos(PIC_PATH="..\\6.Pic\\duck.bmp") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_top.v" Line 1. Module haze_removal_top(Y_ENHANCE_ENABLE=0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v" Line 1. Module dark_channel doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/src_min.v" Line 1. Module src_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v" Line 1. Module search_block_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/matrix_generate_3x3.v" Line 1. Module matrix_generate_3x3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/one_column_ram.v" Line 1. Module one_column_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/calculate_A.v" Line 1. Module calculate_A doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/tx_get.v" Line 1. Module tx_get doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/time_alignment.v" Line 1. Module time_alignment doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v" Line 1. Module haze_removal_cal doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" Line 1. Module sim_cmos(PIC_PATH="..\\6.Pic\\duck.bmp") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_top.v" Line 1. Module haze_removal_top(Y_ENHANCE_ENABLE=0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v" Line 1. Module dark_channel doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/src_min.v" Line 1. Module src_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v" Line 1. Module search_block_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/matrix_generate_3x3.v" Line 1. Module matrix_generate_3x3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/one_column_ram.v" Line 1. Module one_column_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/calculate_A.v" Line 1. Module calculate_A doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/tx_get.v" Line 1. Module tx_get doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/time_alignment.v" Line 1. Module time_alignment doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v" Line 1. Module haze_removal_cal doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.sim_cmos(PIC_PATH="..\\6.Pic\\du...
+Compiling module xil_defaultlib.src_min
+Compiling module xil_defaultlib.fifo_ram
+Compiling module xil_defaultlib.one_column_ram
+Compiling module xil_defaultlib.matrix_generate_3x3
+Compiling module xil_defaultlib.sort3
+Compiling module xil_defaultlib.search_block_min
+Compiling module xil_defaultlib.dark_channel
+Compiling module xil_defaultlib.calculate_A
+Compiling module xil_defaultlib.tx_get
+Compiling module xil_defaultlib.time_alignment
+Compiling module xil_defaultlib.haze_removal_cal
+Compiling module xil_defaultlib.haze_removal_top(Y_ENHANCE_ENABL...
+Compiling module xil_defaultlib.video_to_pic(PIC_PATH="..\\6.Pic...
+Compiling module xil_defaultlib.haze_removal_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot haze_removal_tb_behav
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:20 . Memory (MB): peak = 1211.160 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '20' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "haze_removal_tb_behav -key {Behavioral:sim_1:Functional:haze_removal_tb} -tclbatch {haze_removal_tb.tcl} -view {D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal_tb_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal_tb_behav.wcfg
+source haze_removal_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+WARNING: file ..\6.Pic\duck.bmp could not be opened
+ERROR: File descriptor (0) passed to $fread in file D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v at line 173 is not valid.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'haze_removal_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:31 . Memory (MB): peak = 1211.734 ; gain = 0.574
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'haze_removal_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'haze_removal_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj haze_removal_tb_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 24 for port 'pre_img' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v:54]
+WARNING: [VRFC 10-3091] actual bit length 24 differs from formal bit length 8 for port 'pre_img_y' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v:66]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "haze_removal_tb_behav -key {Behavioral:sim_1:Functional:haze_removal_tb} -tclbatch {haze_removal_tb.tcl} -view {D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal_tb_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal_tb_behav.wcfg
+source haze_removal_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+WARNING: file ..\6.Pic\duck.bmp could not be opened
+ERROR: File descriptor (0) passed to $fread in file D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v at line 173 is not valid.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'haze_removal_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 2259.000 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -step compile -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'haze_removal_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'haze_removal_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj haze_removal_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sim_cmos
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/video_to_pic.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module video_to_pic
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/haze_removal_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module haze_removal_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'haze_removal_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 24 for port 'pre_img' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v:54]
+WARNING: [VRFC 10-3091] actual bit length 24 differs from formal bit length 8 for port 'pre_img_y' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v:66]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" Line 1. Module sim_cmos(PIC_PATH="../../../../../6.Pic/duck.bmp") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_top.v" Line 1. Module haze_removal_top(Y_ENHANCE_ENABLE=0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v" Line 1. Module dark_channel doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/src_min.v" Line 1. Module src_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v" Line 1. Module search_block_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/matrix_generate_3x3.v" Line 1. Module matrix_generate_3x3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/one_column_ram.v" Line 1. Module one_column_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/calculate_A.v" Line 1. Module calculate_A doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/tx_get.v" Line 1. Module tx_get doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/time_alignment.v" Line 1. Module time_alignment doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v" Line 1. Module haze_removal_cal doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" Line 1. Module sim_cmos(PIC_PATH="../../../../../6.Pic/duck.bmp") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_top.v" Line 1. Module haze_removal_top(Y_ENHANCE_ENABLE=0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v" Line 1. Module dark_channel doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/src_min.v" Line 1. Module src_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v" Line 1. Module search_block_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/matrix_generate_3x3.v" Line 1. Module matrix_generate_3x3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/one_column_ram.v" Line 1. Module one_column_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/calculate_A.v" Line 1. Module calculate_A doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/tx_get.v" Line 1. Module tx_get doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/time_alignment.v" Line 1. Module time_alignment doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v" Line 1. Module haze_removal_cal doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.sim_cmos(PIC_PATH="../../../../....
+Compiling module xil_defaultlib.src_min
+Compiling module xil_defaultlib.fifo_ram
+Compiling module xil_defaultlib.one_column_ram
+Compiling module xil_defaultlib.matrix_generate_3x3
+Compiling module xil_defaultlib.sort3
+Compiling module xil_defaultlib.search_block_min
+Compiling module xil_defaultlib.dark_channel
+Compiling module xil_defaultlib.calculate_A
+Compiling module xil_defaultlib.tx_get
+Compiling module xil_defaultlib.time_alignment
+Compiling module xil_defaultlib.haze_removal_cal
+Compiling module xil_defaultlib.haze_removal_top(Y_ENHANCE_ENABL...
+Compiling module xil_defaultlib.video_to_pic(PIC_PATH="../../../...
+Compiling module xil_defaultlib.haze_removal_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot haze_removal_tb_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 2281.602 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+launch_simulation: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 2281.602 ; gain = 0.000
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:12 . Memory (MB): peak = 2281.602 ; gain = 0.000
+run all
+run: Time (s): cpu = 00:00:15 ; elapsed = 00:00:19 . Memory (MB): peak = 2296.281 ; gain = 0.000
+run all
+run: Time (s): cpu = 00:00:03 ; elapsed = 00:00:13 . Memory (MB): peak = 2296.281 ; gain = 0.000
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 52780 KB (Peak: 52780 KB), Simulation CPU Usage: 31452 ms
+INFO: [Simtcl 6-16] Simulation closed
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\src\src_min.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+ERROR: [Common 17-180] Spawn failed: No error
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'haze_removal_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'haze_removal_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj haze_removal_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sim_cmos
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/video_to_pic.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module video_to_pic
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/haze_removal_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module haze_removal_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 24 for port 'pre_img' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v:54]
+WARNING: [VRFC 10-3091] actual bit length 24 differs from formal bit length 8 for port 'pre_img_y' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v:66]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" Line 1. Module sim_cmos(PIC_PATH="../../../../../6.Pic/duck.bmp") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_top.v" Line 1. Module haze_removal_top(Y_ENHANCE_ENABLE=0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v" Line 1. Module dark_channel doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/src_min.v" Line 1. Module src_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v" Line 1. Module search_block_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/matrix_generate_3x3.v" Line 1. Module matrix_generate_3x3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/one_column_ram.v" Line 1. Module one_column_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/calculate_A.v" Line 1. Module calculate_A doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/tx_get.v" Line 1. Module tx_get doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/time_alignment.v" Line 1. Module time_alignment doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v" Line 1. Module haze_removal_cal doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" Line 1. Module sim_cmos(PIC_PATH="../../../../../6.Pic/duck.bmp") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_top.v" Line 1. Module haze_removal_top(Y_ENHANCE_ENABLE=0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v" Line 1. Module dark_channel doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/src_min.v" Line 1. Module src_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v" Line 1. Module search_block_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/matrix_generate_3x3.v" Line 1. Module matrix_generate_3x3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/one_column_ram.v" Line 1. Module one_column_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/calculate_A.v" Line 1. Module calculate_A doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/tx_get.v" Line 1. Module tx_get doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/time_alignment.v" Line 1. Module time_alignment doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v" Line 1. Module haze_removal_cal doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.sim_cmos(PIC_PATH="../../../../....
+Compiling module xil_defaultlib.src_min
+Compiling module xil_defaultlib.fifo_ram
+Compiling module xil_defaultlib.one_column_ram
+Compiling module xil_defaultlib.matrix_generate_3x3
+Compiling module xil_defaultlib.sort3
+Compiling module xil_defaultlib.search_block_min
+Compiling module xil_defaultlib.dark_channel
+Compiling module xil_defaultlib.calculate_A
+Compiling module xil_defaultlib.tx_get
+Compiling module xil_defaultlib.time_alignment
+Compiling module xil_defaultlib.haze_removal_cal
+Compiling module xil_defaultlib.haze_removal_top(Y_ENHANCE_ENABL...
+Compiling module xil_defaultlib.video_to_pic(PIC_PATH="../../../...
+Compiling module xil_defaultlib.haze_removal_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot haze_removal_tb_behav
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 2296.281 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "haze_removal_tb_behav -key {Behavioral:sim_1:Functional:haze_removal_tb} -tclbatch {haze_removal_tb.tcl} -view {D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal_tb_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal_tb_behav.wcfg
+source haze_removal_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'haze_removal_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:13 . Memory (MB): peak = 2296.281 ; gain = 0.000
+run all
+run: Time (s): cpu = 00:00:23 ; elapsed = 00:01:13 . Memory (MB): peak = 2299.371 ; gain = 3.090
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 53236 KB (Peak: 53236 KB), Simulation CPU Usage: 72233 ms
+INFO: [Simtcl 6-16] Simulation closed
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\src\src_min.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+ERROR: [Common 17-180] Spawn failed: No error
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'haze_removal_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'haze_removal_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj haze_removal_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sim_cmos
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/video_to_pic.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module video_to_pic
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/haze_removal_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module haze_removal_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot haze_removal_tb_behav xil_defaultlib.haze_removal_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 24 for port 'pre_img' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v:54]
+WARNING: [VRFC 10-3091] actual bit length 24 differs from formal bit length 8 for port 'pre_img_y' [D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v:66]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" Line 1. Module sim_cmos(PIC_PATH="../../../../../6.Pic/duck.bmp") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_top.v" Line 1. Module haze_removal_top(Y_ENHANCE_ENABLE=0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v" Line 1. Module dark_channel doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/src_min.v" Line 1. Module src_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v" Line 1. Module search_block_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/matrix_generate_3x3.v" Line 1. Module matrix_generate_3x3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/one_column_ram.v" Line 1. Module one_column_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/calculate_A.v" Line 1. Module calculate_A doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/tx_get.v" Line 1. Module tx_get doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/time_alignment.v" Line 1. Module time_alignment doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v" Line 1. Module haze_removal_cal doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/sim_cmos_tb.sv" Line 1. Module sim_cmos(PIC_PATH="../../../../../6.Pic/duck.bmp") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_top.v" Line 1. Module haze_removal_top(Y_ENHANCE_ENABLE=0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/dark_channel.v" Line 1. Module dark_channel doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/src_min.v" Line 1. Module src_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/search_block_min.v" Line 1. Module search_block_min doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/matrix_generate_3x3.v" Line 1. Module matrix_generate_3x3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/one_column_ram.v" Line 1. Module one_column_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/fifo_ram.v" Line 1. Module fifo_ram doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/sort3.v" Line 1. Module sort3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/calculate_A.v" Line 1. Module calculate_A doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/tx_get.v" Line 1. Module tx_get doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/time_alignment.v" Line 1. Module time_alignment doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/src/haze_removal_cal.v" Line 1. Module haze_removal_cal doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.sim_cmos(PIC_PATH="../../../../....
+Compiling module xil_defaultlib.src_min
+Compiling module xil_defaultlib.fifo_ram
+Compiling module xil_defaultlib.one_column_ram
+Compiling module xil_defaultlib.matrix_generate_3x3
+Compiling module xil_defaultlib.sort3
+Compiling module xil_defaultlib.search_block_min
+Compiling module xil_defaultlib.dark_channel
+Compiling module xil_defaultlib.calculate_A
+Compiling module xil_defaultlib.tx_get
+Compiling module xil_defaultlib.time_alignment
+Compiling module xil_defaultlib.haze_removal_cal
+Compiling module xil_defaultlib.haze_removal_top(Y_ENHANCE_ENABL...
+Compiling module xil_defaultlib.video_to_pic(PIC_PATH="../../../...
+Compiling module xil_defaultlib.haze_removal_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot haze_removal_tb_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 2299.371 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "haze_removal_tb_behav -key {Behavioral:sim_1:Functional:haze_removal_tb} -tclbatch {haze_removal_tb.tcl} -view {D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal_tb_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/4.Vivado_Project/haze_removal_tb_behav.wcfg
+source haze_removal_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'haze_removal_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:12 . Memory (MB): peak = 2299.371 ; gain = 0.000
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\src\src_min.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\src\src_min.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\src\src_min.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\dark_unhaze\Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm\1.RTL\tb\video_to_pic.sv:]
+ERROR: [Common 17-180] Spawn failed: No error
+run 10 ms
+The picture is saved in ../../../../../6.Pic/outcom.bmp
+$stop called at time : 8200977 ns : File "D:/dark_unhaze/Hardware-Implementation-of-the-Dark-Channel-Prior-Haze-Removal-Algorithm/1.RTL/tb/video_to_pic.sv" Line 118
+run: Time (s): cpu = 00:00:31 ; elapsed = 00:01:35 . Memory (MB): peak = 2306.648 ; gain = 0.000
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 52824 KB (Peak: 52824 KB), Simulation CPU Usage: 92155 ms
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Sep 13 12:00:47 2025...
